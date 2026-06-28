@@ -1,0 +1,299 @@
+/* Smart Task Manager – Admin Styles v1.2.0
+   Namespace: .stm-* (no global overwrites) */
+
+/* ── Wrap ── */
+.stm-wrap h1 {
+	margin-bottom: 1rem;
+}
+
+/* ── Notice ── */
+.stm-notice {
+	display: flex;
+	align-items: center;
+	gap: .6rem;
+	padding: .75rem 1.25rem;
+	border-radius: 6px;
+	margin: 1rem 0;
+	max-width: 980px;
+	font-weight: 500;
+	font-size: .9rem;
+	animation: stm-fadein .3s ease;
+}
+
+@keyframes stm-fadein {
+	from { opacity: 0; transform: translateY(-6px); }
+	to   { opacity: 1; transform: translateY(0); }
+}
+
+.stm-notice--success {
+	background: #d1fae5;
+	border-left: 4px solid #10b981;
+	color: #065f46;
+}
+
+.stm-notice--error {
+	background: #fee2e2;
+	border-left: 4px solid #ef4444;
+	color: #7f1d1d;
+}
+
+.stm-notice__icon {
+	font-size: 1rem;
+	font-weight: 700;
+}
+
+/* ── Card ── */
+.stm-card {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 6px;
+	padding: 1.5rem 2rem;
+	margin-top: 1.5rem;
+	max-width: 980px;
+	box-shadow: 0 1px 3px rgba(0,0,0,.04);
+}
+
+.stm-card h2 {
+	margin-top: 0;
+	font-size: 1.1rem;
+	border-bottom: 1px solid #f0f0f1;
+	padding-bottom: .75rem;
+	margin-bottom: 1.25rem;
+}
+
+.stm-card .required {
+	color: #d63638;
+	margin-left: 2px;
+}
+
+/* ── Form actions ── */
+.stm-form-actions {
+	display: flex;
+	align-items: center;
+	gap: .75rem;
+	margin-top: 1rem;
+}
+
+/* ── Table header ── */
+.stm-table-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: .5rem;
+	margin-bottom: .5rem;
+}
+
+.stm-table-header h2 {
+	margin: 0;
+	border: none;
+	padding: 0;
+}
+
+/* ── Filter tabs ── */
+.stm-filter-tabs {
+	display: flex;
+	list-style: none;
+	margin: .5rem 0 1rem;
+	padding: 0;
+	border-bottom: 1px solid #c3c4c7;
+	width: 100%;
+}
+
+.stm-filter-tabs li a {
+	display: inline-block;
+	padding: .45rem 1rem;
+	text-decoration: none;
+	color: #2271b1;
+	font-size: .85rem;
+	border: 1px solid transparent;
+	border-bottom: none;
+	border-radius: 4px 4px 0 0;
+	margin-bottom: -1px;
+}
+
+.stm-filter-tabs li a:hover { background: #f6f7f7; }
+
+.stm-filter-tabs li a.current {
+	background: #fff;
+	border-color: #c3c4c7;
+	color: #1d2327;
+	font-weight: 600;
+}
+
+/* ── Status badges ── */
+.stm-status {
+	display: inline-block;
+	padding: 3px 10px;
+	border-radius: 12px;
+	font-size: .75rem;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: .04em;
+}
+
+.stm-status--pending   { background: #fef3cd; color: #856404; }
+.stm-status--completed { background: #d1e7dd; color: #0a5c36; }
+
+/* ── Priority badges ── */
+.stm-priority {
+	display: inline-block;
+	padding: 3px 10px;
+	border-radius: 12px;
+	font-size: .75rem;
+	font-weight: 600;
+}
+
+.stm-priority--high   { background: #fee2e2; color: #b91c1c; }
+.stm-priority--medium { background: #fef9c3; color: #92400e; }
+.stm-priority--low    { background: #e0f2fe; color: #075985; }
+
+/* ── Overdue ── */
+.stm-row--overdue td { background: #fff7f7 !important; }
+
+.stm-overdue-badge {
+	display: inline-block;
+	margin-left: 6px;
+	padding: 1px 7px;
+	border-radius: 10px;
+	font-size: .7rem;
+	font-weight: 700;
+	background: #fee2e2;
+	color: #b91c1c;
+	vertical-align: middle;
+	text-transform: uppercase;
+}
+
+/* ── Completed row ── */
+.stm-row--completed .stm-task-title {
+	color: #6c757d;
+	text-decoration: line-through;
+}
+
+/* ── Actions ── */
+.stm-actions {
+	display: flex;
+	gap: .4rem;
+	flex-wrap: wrap;
+}
+
+.stm-edit.button  { color: #2271b1; border-color: #2271b1; }
+.stm-edit.button:hover  { background: #2271b1; color: #fff; }
+.stm-delete.button { color: #d63638; border-color: #d63638; }
+.stm-delete.button:hover { background: #d63638; color: #fff; }
+
+/* ── Table ── */
+.stm-table th,
+.stm-table td { vertical-align: middle; }
+
+/* ── Empty ── */
+.stm-empty {
+	color: #646970;
+	font-style: italic;
+	padding: 1rem 0;
+}
+
+/* ── Dashboard Widget ── */
+.stm-widget-summary {
+	display: flex;
+	gap: 1rem;
+	margin-bottom: 1rem;
+}
+
+.stm-widget-stat {
+	flex: 1;
+	text-align: center;
+	padding: .75rem .5rem;
+	border-radius: 6px;
+	background: #f6f7f7;
+	border: 1px solid #e0e0e0;
+}
+
+.stm-widget-stat--pending   { background: #fef9e7; border-color: #f9ca24; }
+.stm-widget-stat--completed { background: #eafaf1; border-color: #2ecc71; }
+
+.stm-widget-stat__number {
+	display: block;
+	font-size: 1.6rem;
+	font-weight: 700;
+	color: #1d2327;
+	line-height: 1;
+}
+
+.stm-widget-stat__label {
+	display: block;
+	font-size: .75rem;
+	color: #646970;
+	margin-top: .25rem;
+	text-transform: uppercase;
+}
+
+.stm-widget-list {
+	margin: 0 0 1rem;
+	padding: 0;
+	list-style: none;
+}
+
+.stm-widget-list__item {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: .4rem .5rem;
+	border-bottom: 1px solid #f0f0f1;
+	font-size: .85rem;
+}
+
+.stm-widget-list__item--completed .stm-widget-list__title {
+	text-decoration: line-through;
+	color: #646970;
+}
+
+.stm-widget-badge {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 10px;
+	font-size: .7rem;
+	font-weight: 600;
+	flex-shrink: 0;
+}
+
+.stm-widget-badge--high   { background: #fee2e2; color: #b91c1c; }
+.stm-widget-badge--medium { background: #fef9c3; color: #92400e; }
+.stm-widget-badge--low    { background: #e0f2fe; color: #075985; }
+
+.stm-widget-empty { color: #646970; font-style: italic; }
+
+.stm-widget-cta { margin-top: .5rem; }
+
+/* ── Responsive ── */
+@media screen and (max-width: 782px) {
+	.stm-card { padding: 1rem; }
+
+	.stm-table thead { display: none; }
+
+	.stm-table tr {
+		display: block;
+		margin-bottom: 1rem;
+		border: 1px solid #c3c4c7;
+		border-radius: 4px;
+	}
+
+	.stm-table td {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		padding: .5rem .75rem;
+		border-bottom: 1px solid #f0f0f1;
+		font-size: .85rem;
+	}
+
+	.stm-table td::before {
+		content: attr(data-label);
+		font-weight: 600;
+		color: #1d2327;
+		margin-right: .5rem;
+		flex-shrink: 0;
+	}
+
+	.stm-widget-summary { flex-direction: column; }
+}
